@@ -1,4 +1,4 @@
-LifeLink README description 
+
 🩸 LifeLink – Smart Blood Donation & Donor Connection Platform
 
 Every Drop Counts, Every Life Matters! ❤️
